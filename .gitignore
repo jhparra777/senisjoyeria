@@ -1,0 +1,4 @@
+# Dependencias y archivos sensibles
+.env
+*.log
+/vendor/
