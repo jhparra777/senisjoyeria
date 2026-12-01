@@ -1,0 +1,50 @@
+{
+  "Anillos": [
+    {
+      "titulo": "Muestra Anillo 1",
+      "nombre_imagen": "Producto 1",
+      "ruta": "productos/HwxnRrZK9trh7rKaSvK20KaHWOUy6SAdl5LcA8J.jpg",
+      "precio": 1850.00,
+      "material": "Oro 18 kilates",
+      "descripcion": "Texto de ejemplo: reemplázalo por la descripción real de la pieza."
+    },
+    {
+      "titulo": "Muestra Anillo 2",
+      "nombre_imagen": "9HwxnRrZK9trh7rKaSvK20KaHWOUy6SAdl5LcA8J.jpg",
+      "ruta": "productos/",
+      "precio": 2400.00,
+      "material": "Oro 18 kilates",
+      "descripcion": "Texto de ejemplo: reemplázalo por la descripción real de la pieza."
+    }
+  ],
+  "Relojes": [
+    {
+      "titulo": "Muestra Reloj 1",
+      "nombre_imagen": "9HwxnRrZK9trh7rKaSvK20KaHWOUy6SAdl5LcA8J.jpg",
+      "ruta": "productos/",
+      "precio": 980.00,
+      "material": "Acero inoxidable",
+      "descripcion": "Texto de ejemplo: reemplázalo por la descripción real de la pieza."
+    }
+  ],
+  "Cadenas / Pulseras": [
+    {
+      "titulo": "Muestra Cadena 1",
+      "nombre_imagen": "9HwxnRrZK9trh7rKaSvK20KaHWOUy6SAdl5LcA8J.jpg",
+      "ruta": "productos/",
+      "precio": 1320.00,
+      "material": "Oro 18 kilates",
+      "descripcion": "Texto de ejemplo: reemplázalo por la descripción real de la pieza."
+    }
+  ],
+  "Aretes": [
+    {
+      "titulo": "Muestra Aretes 1",
+      "nombre_imagen": "9HwxnRrZK9trh7rKaSvK20KaHWOUy6SAdl5LcA8J.jpg",
+      "ruta": "productos/",
+      "precio": 760.00,
+      "material": "Oro 18 kilates",
+      "descripcion": "Texto de ejemplo: reemplázalo por la descripción real de la pieza."
+    }
+  ]
+}

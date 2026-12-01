@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jesús H. Parra B. — Ingeniería informática, automatización con IA, ingeniería y análisis de datos.">
+  <title>Jesús H. Parra | Tecnología, Datos e IA</title>
+  <style>
+    :root {
+      --ink: #17243a;
+      --muted: #64748b;
+      --blue: #2563eb;
+      --blue-dark: #1746a2;
+      --pale: #eff6ff;
+      --line: #e5eaf2;
+      --white: #fff;
+      --bg: #f8fafc;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background: var(--bg);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1100px, calc(100% - 40px)); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.94);
+      border-bottom: 1px solid var(--line); backdrop-filter: blur(12px);
+    }
+    nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 800; letter-spacing: -.04em; font-size: 1.1rem; }
+    .brand span { color: var(--blue); }
+    .navlinks { display: flex; gap: 25px; color: #475569; font-size: .92rem; }
+    .navlinks a:hover { color: var(--blue); }
+    .hero { padding: 76px 0 70px; background: linear-gradient(135deg, #f8fbff 0%, #edf4ff 100%); }
+    .hero-grid { display: grid; grid-template-columns: 1.35fr .8fr; align-items: center; gap: 65px; }
+    .eyebrow { color: var(--blue); font-weight: 750; letter-spacing: .12em; text-transform: uppercase; font-size: .76rem; }
+    h1 { font-size: clamp(2.5rem, 5vw, 4.4rem); line-height: 1.08; letter-spacing: -.055em; margin: 14px 0 18px; }
+    h1 span { color: var(--blue); }
+    .lead { color: #526176; font-size: 1.12rem; max-width: 650px; margin: 0 0 28px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 20px; border-radius: 10px; font-weight: 700; transition: .2s; }
+    .primary { background: var(--blue); color: white; box-shadow: 0 8px 20px #2563eb2b; }
+    .primary:hover { background: var(--blue-dark); transform: translateY(-2px); }
+    .secondary { border: 1px solid #cbd5e1; background: white; color: var(--ink); }
+    .secondary:hover { border-color: var(--blue); color: var(--blue); }
+    .portrait-wrap { justify-self: center; width: min(320px, 100%); }
+    .portrait {
+      width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block;
+      border-radius: 28px; background: #dbeafe; border: 8px solid white;
+      box-shadow: 0 24px 60px #1e3a8a20;
+    }
+    .photo-note { color: #748198; font-size: .78rem; text-align: center; margin: 10px 0 0; }
+    section { padding: 76px 0; }
+    .section-head { max-width: 680px; margin-bottom: 34px; }
+    .section-head h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); line-height: 1.2; letter-spacing: -.04em; margin: 8px 0 12px; }
+    .section-head p { color: var(--muted); margin: 0; }
+    .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { background: white; border: 1px solid var(--line); border-radius: 16px; padding: 25px; box-shadow: 0 8px 24px #0f172a08; }
+    .card .symbol { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 12px; background: var(--pale); color: var(--blue); font-size: 1.25rem; }
+    .card h3 { margin: 16px 0 8px; font-size: 1.12rem; }
+    .card p { color: var(--muted); margin: 0; font-size: .94rem; }
+    .about { background: white; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .about-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 55px; align-items: start; }
+    .about h2 { font-size: 2.2rem; line-height: 1.2; letter-spacing: -.04em; margin: 8px 0; }
+    .about-copy { color: #526176; }
+    .facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 22px; }
+    .fact { padding: 14px 16px; background: var(--bg); border-radius: 12px; }
+    .fact strong { display: block; color: var(--ink); font-size: .94rem; }
+    .fact span { color: var(--muted); font-size: .84rem; }
+    .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .project-card { background: white; border: 1px solid var(--line); border-radius: 16px; padding: 23px; }
+    .project-card h3 { margin: 0 0 8px; font-size: 1.08rem; }
+    .project-card p { color: var(--muted); font-size: .92rem; margin: 0 0 16px; }
+    .project-card a { color: var(--blue); font-weight: 700; font-size: .9rem; }
+    .skills { background: var(--pale); }
+    .tags { display: flex; flex-wrap: wrap; gap: 10px; }
+    .tag { background: white; border: 1px solid #dbe7fb; border-radius: 999px; padding: 8px 14px; color: #38527a; font-size: .88rem; }
+    .contact { text-align: center; }
+    .contact .section-head { margin: 0 auto 26px; }
+    .contact-panel { background: #172f59; color: white; border-radius: 22px; padding: 48px 25px; }
+    .contact-panel p { color: #d3def0; margin: 8px auto 24px; max-width: 580px; }
+    .contact-panel .btn { background: white; color: #173c80; }
+    .contact-links { margin-top: 20px; display: flex; justify-content: center; flex-wrap: wrap; gap: 18px; color: #e2eaf7; font-size: .9rem; }
+    footer { border-top: 1px solid var(--line); padding: 22px 0; color: var(--muted); font-size: .84rem; text-align: center; }
+    @media (max-width: 780px) {
+      .navlinks { gap: 12px; font-size: .82rem; }
+      .hero { padding: 52px 0; }
+      .hero-grid, .about-grid { grid-template-columns: 1fr; gap: 35px; }
+      .portrait-wrap { grid-row: 1; width: min(245px, 75%); }
+      .services { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 540px) {
+      .wrap { width: min(100% - 30px, 1100px); }
+      nav { min-height: 64px; align-items: flex-start; padding: 16px 0; flex-direction: column; gap: 8px; }
+      .navlinks { width: 100%; overflow-x: auto; padding-bottom: 3px; }
+      .services, .projects, .facts { grid-template-columns: 1fr; }
+      section { padding: 58px 0; }
+      .card { padding: 21px; }
+    }
+    .portrait {
+        width: 100%;
+        /* Mantén el height o aspect-ratio que ya tenías definido */
+        object-fit: cover;
+        display: block;    
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Navegación principal">
+      <a class="brand" href="#inicio">Jesús H. Parra<span>.</span></a>
+      <div class="navlinks">
+        <a href="#servicios">Servicios</a>
+        <a href="#perfil">Perfil</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Tecnología · Datos · Inteligencia Artificial</div>
+        <h1>Transformo retos tecnológicos en <span>soluciones prácticas.</span></h1>
+        <p class="lead">Soy Jesús H. Parra, Ingeniero en Informática especializado en automatización de procesos con IA, ingeniería de datos y administración de bases de datos. Ayudo a las organizaciones a optimizar procesos, aprovechar sus datos y fortalecer su infraestructura tecnológica.</p>
+        <div class="actions">
+          <a class="btn primary" href="#contacto">Hablemos de tu proyecto</a>
+          <a class="btn secondary" href="#servicios">Conoce mis servicios</a>
+        </div>
+      </div>
+      <div class="portrait-wrap">
+  <div class="portrait-wrap">
+        <!-- Coloca tu fotografía profesional en la misma carpeta y nómbrala foto-jesus.jpg -->
+        <img class="portrait" src="/JesusParra.jpg" alt="Fotografía profesional de Jesús H. Parra"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+        <div class="portrait" style="display:none; place-items:center; padding:25px; text-align:center; color:#31558b; font-weight:700;">
+          Añade aquí tu fotografía profesional<br><small style="font-weight:400">archivo: /JesusParra.jpg</small>
+        </div>
+        <p class="photo-note">Experiencia, criterio técnico y orientación a resultados.</p>
+      </div>
+  <div class="portrait" style="display:none; place-items:center; padding:25px; text-align:center; color:#31558b; font-weight:700;">
+    Añade aquí tu video profesional<br><small style="font-weight:400">archivo: public/JesusParra.mp4</small>
+  </div>
+
+  <p class="photo-note">Experiencia, criterio técnico y orientación a resultados.</p>
+</div>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Cómo puedo ayudarte</div>
+        <h2>Servicios profesionales</h2>
+        <p>Soluciones tecnológicas enfocadas en la continuidad operativa, la eficiencia y el valor que generan los datos.</p>
+      </div>
+      <div class="services">
+        <article class="card">
+          <div class="symbol">✦</div>
+          <h3>Automatización con IA</h3>
+          <p>Diseño y mejora de flujos de trabajo con n8n, agentes de IA e ingeniería de prompts para reducir tareas repetitivas y apoyar procesos de negocio.</p>
+        </article>
+        <article class="card">
+          <div class="symbol">▤</div>
+          <h3>Ingeniería y análisis de datos</h3>
+          <p>Integración y transformación de datos mediante procesos ETL/ELT, análisis exploratorio y desarrollo de reportes para facilitar decisiones.</p>
+        </article>
+        <article class="card">
+          <div class="symbol">⌘</div>
+          <h3>Bases de datos</h3>
+          <p>Administración, optimización, respaldos, seguridad y alta disponibilidad en PostgreSQL, SQL Server y MySQL.</p>
+        </article>
+        <article class="card">
+          <div class="symbol">☁</div>
+          <h3>Infraestructura tecnológica</h3>
+          <p>Soporte y administración de servidores Linux y Windows, entornos virtuales y servicios en la nube.</p>
+        </article>
+        <article class="card">
+          <div class="symbol">↗</div>
+          <h3>Continuidad operativa</h3>
+          <p>Apoyo en estrategias de respaldo, replicación de datos y recuperación ante desastres para fortalecer la disponibilidad de los servicios.</p>
+        </article>
+        <article class="card">
+          <div class="symbol">▣</div>
+          <h3>Soluciones a medida</h3>
+          <p>Desarrollo de herramientas y componentes tecnológicos con Python, SQL, APIs y plataformas modernas, según las necesidades del proyecto.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="perfil">
+    <div class="wrap about-grid">
+      <div>
+        <div class="eyebrow">Perfil profesional</div>
+        <h2>Experiencia que conecta tecnología y negocio.</h2>
+      </div>
+      <div class="about-copy">
+        <p>Soy Ingeniero en Informática con trayectoria en proyectos de tecnología para los sectores financiero, hidrocarburos y salud. He trabajado en administración de bases de datos, plataformas de servidores, centros de procesamiento de datos, recuperación ante desastres y automatización.</p>
+        <p>Complemento mi experiencia con formación en Ciencia de Datos, Ingeniería de Datos, Machine Learning y análisis de datos. Me caracterizan la capacidad de aprendizaje, el pensamiento crítico, la adaptabilidad y la resolución de problemas.</p>
+        <div class="facts">
+          <div class="fact"><strong>Ingeniería informática</strong><span>Formación universitaria</span></div>
+          <div class="fact"><strong>Datos e IA</strong><span>Automatización y analítica</span></div>
+          <div class="fact"><strong>Infraestructura</strong><span>Servidores y bases de datos</span></div>
+          <div class="fact"><strong>Experiencia multisectorial</strong><span>Finanzas, hidrocarburos y salud</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyectos">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Trabajo aplicado</div>
+        <h2>Proyectos destacados</h2>
+        <p>Algunos ejemplos de aplicación de inteligencia artificial, aprendizaje automático y análisis de datos.</p>
+      </div>
+      <div class="projects">
+        <article class="project-card">
+          <h3>Agente de IA para evaluaciones de desempeño</h3>
+          <p>Consultor 360: automatización de evaluaciones, análisis masivo de datos y generación de resultados estandarizados y feedback técnico.</p>
+          <a href="https://github.com/ing-jhparra/Agente-IA-360" target="_blank" rel="noopener">Ver proyecto en GitHub ↗</a>
+        </article>
+        <article class="project-card">
+          <h3>Clasificación de fracturas óseas</h3>
+          <p>Modelos de aprendizaje profundo para detección y clasificación de fracturas en radiografías, con preparación de datos y pipelines de Machine Learning.</p>
+          <a href="https://github.com/ing-jhparra/Clasificacion-de-fracturas-oseas-a-partir-de-radiografias" target="_blank" rel="noopener">Ver proyecto en GitHub ↗</a>
+        </article>
+        <article class="project-card">
+          <h3>Análisis de flota de taxis eléctricos en Nueva York</h3>
+          <p>Arquitectura de datos en la nube, análisis predictivo y dashboard interactivo para visualizar indicadores clave.</p>
+          <a href="https://github.com/ing-jhparra/nyc-taxis" target="_blank" rel="noopener">Ver proyecto en GitHub ↗</a>
+        </article>
+        <article class="project-card">
+          <h3>Análisis de siniestros viales</h3>
+          <p>Análisis exploratorio para identificar patrones y anomalías, evaluar la calidad de los datos y comunicar hallazgos mediante visualizaciones.</p>
+          <a href="https://github.com/ing-jhparra/Proyecto-de-analisis-de-datos-en-Siniestros-Viales" target="_blank" rel="noopener">Ver proyecto en GitHub ↗</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Herramientas y tecnologías</div>
+        <h2>Conocimientos técnicos</h2>
+        <p>Experiencia y conocimientos en herramientas para construir, integrar y mantener soluciones tecnológicas.</p>
+      </div>
+      <div class="tags">
+        <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">PostgreSQL</span>
+        <span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">MongoDB</span>
+        <span class="tag">n8n</span><span class="tag">Agentes de IA</span><span class="tag">Prompt Engineering</span>
+        <span class="tag">Machine Learning</span><span class="tag">Pandas</span><span class="tag">Scikit-learn</span>
+        <span class="tag">Power BI</span><span class="tag">ETL / ELT</span><span class="tag">Docker</span>
+        <span class="tag">AWS</span><span class="tag">Linux</span><span class="tag">FastAPI</span>
+        <span class="tag">JavaScript</span><span class="tag">Laravel</span><span class="tag">Airflow</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto">
+    <div class="wrap">
+      <div class="contact-panel">
+        <div class="eyebrow" style="color:#9fc2ff">Contacto</div>
+        <h2>¿Tienes un reto tecnológico?</h2>
+        <p>Conversemos sobre cómo la automatización, los datos y la tecnología pueden aportar valor a tu organización o proyecto.</p>
+        <a class="btn" href="mailto:parra.jesus@gmail.com?subject=Consulta%20sobre%20servicios%20profesionales">Escríbeme por correo</a>
+        <div class="contact-links">
+          <a href="tel:+584245590953">+58 424-559-0953</a>
+          <a href="https://www.linkedin.com/in/jesus-horacio-parra-belandria/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/ing-jhparra" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:parra.jesus@gmail.com">parra.jesus@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">© <span id="year"></span> Jesús H. Parra B. · Ingeniería informática, datos e inteligencia artificial</div>
+</footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

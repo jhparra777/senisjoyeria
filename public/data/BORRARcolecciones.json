@@ -1,0 +1,50 @@
+{
+  "Anillos": [
+    {
+      "titulo": "Muestra Anillo 1",
+      "nombre_imagen": "producto1.jpeg",
+      "ruta": "/colecciones/producto1.jpeg",
+      "precio": 1850.00,
+      "material": "Oro 18 kilates",
+      "descripcion": "Texto de ejemplo: reemplázalo por la descripción real de la pieza."
+    },
+    {
+      "titulo": "Muestra Anillo 2",
+      "nombre_imagen": "producto2.jpeg",
+      "ruta": "/colecciones/producto2.jpeg",
+      "precio": 2400.00,
+      "material": "Oro 18 kilates",
+      "descripcion": "Texto de ejemplo: reemplázalo por la descripción real de la pieza."
+    }
+  ],
+  "Relojes": [
+    {
+      "titulo": "Muestra Reloj 1",
+      "nombre_imagen": "producto3.jpeg",
+      "ruta": "/colecciones/producto3.jpeg",
+      "precio": 980.00,
+      "material": "Acero inoxidable",
+      "descripcion": "Texto de ejemplo: reemplázalo por la descripción real de la pieza."
+    }
+  ],
+  "Cadenas / Pulseras": [
+    {
+      "titulo": "Muestra Cadena 1",
+      "nombre_imagen": "producto4.jpeg",
+      "ruta": "/colecciones/producto4.jpeg",
+      "precio": 1320.00,
+      "material": "Oro 18 kilates",
+      "descripcion": "Texto de ejemplo: reemplázalo por la descripción real de la pieza."
+    }
+  ],
+  "Aretes": [
+    {
+      "titulo": "Muestra Aretes 1",
+      "nombre_imagen": "producto5.jpeg",
+      "ruta": "/colecciones/producto3.jpeg",
+      "precio": 760.00,
+      "material": "Oro 18 kilates",
+      "descripcion": "Texto de ejemplo: reemplázalo por la descripción real de la pieza."
+    }
+  ]
+}
