@@ -44,7 +44,7 @@
           >
         </div>
         <p class="font-serif text-lg font-medium text-charcoal mt-4">
-          Don Oscar Belandria Mora
+          Don Senis Oscar Belandria Mora
         </p>
         <p class="text-xs uppercase tracking-widest text-muted mt-1">
           Fundador de Joyería Senis
@@ -57,7 +57,7 @@
           De Las Tapias a la Carrera Cuarta de Tovar
         </h2>
         <p>
-          Nacido en la aldea Las Tapias, en la Villa de Bailadores, estado Mérida, <strong class="text-charcoal font-medium">Don Oscar Belandria Mora</strong> aprendió desde los 12 años el valor del trabajo honrado y la constancia. Tras sus primeros pasos laborales y su participación en la construcción del Teleférico de Mérida, regresó a Tovar, donde descubrió su verdadera vocación en la relojería y la joyería junto a su primo hermano Justo Rosales.
+          Nacido en la aldea Las Tapias, en la Villa de Bailadores, estado Mérida, <strong class="text-charcoal font-medium">Don Senis Oscar Belandria Mora</strong> aprendió desde los 12 años el valor del trabajo honrado y la constancia. Tras sus primeros pasos laborales y su participación en la construcción del Teleférico de Mérida, regresó a Tovar, donde descubrió su verdadera vocación en la relojería y la joyería junto a su primo hermano Justo Rosales.
         </p>
         <p>
           El <strong class="text-charcoal font-medium">8 de septiembre de 1965</strong> materializó su sueño al fundar la Joyería Suiza —hoy reconocida como <strong class="text-charcoal font-medium">Joyería Senis</strong>— frente a la Plaza y la Iglesia Nuestra Señora de Regla, convirtiéndose en un símbolo de confianza para generaciones de familias.
@@ -77,7 +77,7 @@
           <img
             src="{{ asset('imagenes/familia/ElLegado.jpg') }}"
             onerror="this.src='{{ asset('imagenes/familia/ElLegado.jpg') }}'"
-            alt="Don Oscar Belandria Mora - Fundador de Joyería Senis"
+            alt="Don Senis Oscar Belandria Mora - Fundador de Joyería Senis"
             class="w-full h-auto object-cover rounded-sm"
           >
         </div>
@@ -117,7 +117,7 @@
           Cinco Hijos, Una Misma Tradición
         </h2>
         <p class="text-sm sm:text-base text-muted leading-relaxed">
-          De la unión matrimonial de Don Oscar nacieron cinco hijos que crecieron rodeados de la cultura del trabajo, el comercio y el respeto por el oficio joyero, asegurando la continuidad del legado familiar.
+          De la unión matrimonial de Don Senis Oscar nacieron cinco hijos que crecieron rodeados de la cultura del trabajo, el comercio y el respeto por el oficio joyero, asegurando la continuidad del legado familiar.
         </p>
       </div>
 

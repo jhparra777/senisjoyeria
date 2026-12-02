@@ -11,7 +11,7 @@
         </p>
         <p class="text-muted text-base leading-relaxed mb-8">
           Desde el 8 de septiembre de 1965. La historia de un hombre que convirtió un sueño en legado. Nuestra historia comienza mucho antes de abrir las puertas de nuestra primera joyería.
-          Don Oscar Belandria Mora nació en la aldea Las Tapias, en la Villa de Bailadores, estado Mérida, Venezuela. Desde muy joven conoció el significado del esfuerzo y el trabajo. Cuando apenas tenía 12 años, salió de su hogar en busca de mejores oportunidades y de un futuro diferente.
+          Don Senis Oscar Belandria Mora nació en la aldea Las Tapias, en la Villa de Bailadores, estado Mérida, Venezuela. Desde muy joven conoció el significado del esfuerzo y el trabajo. Cuando apenas tenía 12 años, salió de su hogar en busca de mejores oportunidades y de un futuro diferente.
 
         <!-- Botón para abrir la historia -->
 <div class="flex flex-wrap gap-4">
