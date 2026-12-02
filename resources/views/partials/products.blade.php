@@ -1,8 +1,15 @@
+@push('styles')
+<style>
+  .carousel-track { scrollbar-width: none; -ms-overflow-style: none; }
+  .carousel-track::-webkit-scrollbar { display: none; }
+</style>
+@endpush
+
 <section id="productos" class="py-16 sm:py-24 border-t border-neutral-100">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-20">
 
     <!-- Título -->
-    <div class="mb-8 text-center sm:text-left">
+    <div class="mb-8">
       <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-charcoal">
         Nuestras Colecciones
       </h2>
@@ -24,9 +31,22 @@
       </div>
     </div>
 
-    <!-- Cuadrícula -->
-    <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-14">
-      {{-- Se renderiza con JS (ver @push('scripts') en landing.blade.php) --}}
+    <!-- Carrusel (desliza con el dedo, el mouse o las flechas) -->
+    <div class="relative">
+      <button id="carousel-prev" type="button" onclick="scrollCarousel(-1)" aria-label="Piezas anteriores"
+              class="absolute top-[38%] -translate-y-1/2 z-10 left-1 md:-left-16 w-10 h-10 md:w-11 md:h-11 flex items-center justify-center rounded-full bg-burgundy text-white shadow-lg ring-2 ring-white hover:bg-burgundy-hover transition-colors cursor-pointer disabled:bg-neutral-200 disabled:text-neutral-400 disabled:shadow-none disabled:pointer-events-none">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+      </button>
+
+      <div id="products-grid" role="region" aria-roledescription="carrusel" aria-label="Piezas de la colección" tabindex="0"
+           class="carousel-track flex gap-8 overflow-x-auto snap-x snap-mandatory pb-2 focus:outline-none">
+        {{-- Se renderiza con JS (ver @push('scripts') en landing.blade.php) --}}
+      </div>
+
+      <button id="carousel-next" type="button" onclick="scrollCarousel(1)" aria-label="Piezas siguientes"
+              class="absolute top-[38%] -translate-y-1/2 z-10 right-1 md:-right-16 w-10 h-10 md:w-11 md:h-11 flex items-center justify-center rounded-full bg-burgundy text-white shadow-lg ring-2 ring-white hover:bg-burgundy-hover transition-colors cursor-pointer disabled:bg-neutral-200 disabled:text-neutral-400 disabled:shadow-none disabled:pointer-events-none">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+      </button>
     </div>
 
   </div>

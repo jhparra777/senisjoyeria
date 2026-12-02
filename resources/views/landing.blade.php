@@ -12,8 +12,7 @@
 
 @push('scripts')
 <script>
-  // Los datos viven en public/data/colecciones.json (categoría -> lista de piezas)
-  // const COLECCIONES_URL = "{{ asset('data/colecciones.json') }}";
+  // Los datos vienen de la base de datos (categoría -> lista de piezas) vía /colecciones.json
   const COLECCIONES_URL = "{{ route('colecciones.json') }}";
 
   // Lista plana: la usa también el carrito (addToCart busca aquí por id)
@@ -59,7 +58,7 @@
       renderProducts();
     } catch (err) {
       console.error('No se pudo cargar colecciones.json', err);
-      grid.innerHTML = '<p class="col-span-full text-center text-sm text-muted py-12">No pudimos cargar las colecciones. Inténtalo de nuevo más tarde.</p>';
+      grid.innerHTML = '<p class="w-full text-center text-sm text-muted py-12">No pudimos cargar las colecciones. Inténtalo de nuevo más tarde.</p>';
     }
   }
 
@@ -94,13 +93,15 @@
         return a.featuredOrder - b.featuredOrder;
       });
 
+    grid.scrollTo({ left: 0, behavior: 'instant' });
+
     if (visibleList.length === 0) {
-      grid.innerHTML = '<p class="col-span-full text-center text-sm text-muted py-12">Pronto tendremos nuevas piezas en esta colección.</p>';
+      grid.innerHTML = '<p class="w-full text-center text-sm text-muted py-12">Pronto tendremos nuevas piezas en esta colección.</p>';
       return;
     }
 
     grid.innerHTML = visibleList.map((product, index) => `
-      <button type="button" data-index="${index}" aria-label="Ver ${esc(product.name)}" class="group text-left cursor-pointer focus:outline-none">
+      <button type="button" data-index="${index}" aria-label="Ver ${esc(product.name)}" class="group text-left cursor-pointer focus:outline-none snap-start shrink-0 w-[78%] sm:w-[calc(50%-1rem)] lg:w-[calc(25%-1.5rem)]">
         <div class="aspect-[4/5] overflow-hidden bg-neutral-50/70 border border-neutral-100 group-hover:border-neutral-300 group-focus-visible:border-burgundy transition-colors duration-500">
           <img
             src="${esc(product.image)}"
@@ -116,7 +117,36 @@
         </div>
       </button>
     `).join('');
+
+    updateCarouselArrows();
   }
+
+  // ---------- Carrusel ----------
+  const GAP = 32; // gap-8
+  const prevBtn = document.getElementById('carousel-prev');
+  const nextBtn = document.getElementById('carousel-next');
+
+  function scrollCarousel(dir) {
+    const card = grid.querySelector('[data-index]');
+    if (!card) return;
+    const step = card.offsetWidth + GAP;
+    const visible = Math.max(1, Math.floor((grid.clientWidth + GAP) / step));
+    grid.scrollBy({ left: dir * visible * step, behavior: 'smooth' });
+  }
+
+  function updateCarouselArrows() {
+    const max = grid.scrollWidth - grid.clientWidth;
+    prevBtn.disabled = grid.scrollLeft <= 4;
+    nextBtn.disabled = grid.scrollLeft >= max - 4;
+  }
+
+  grid.addEventListener('scroll', updateCarouselArrows, { passive: true });
+  window.addEventListener('resize', updateCarouselArrows);
+
+  grid.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft')  { e.preventDefault(); scrollCarousel(-1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); scrollCarousel(1); }
+  });
 
   grid.addEventListener('click', (e) => {
     const card = e.target.closest('[data-index]');
