@@ -38,7 +38,7 @@
                        El 8 de septiembre de 1965 abrió las puertas de la Joyería Suiza, ubicada en la carrera cuarta de Tovar, diagonal a la Plaza y a la Iglesia Nuestra Señora de Regla, patrona de la ciudad.
                        Con el tiempo, el establecimiento adoptó el nombre de Joyería Senis, convirtiéndose en una referencia comercial para muchas familias de la región.
                        En su vida personal también consolidó una familia al contraer matrimonio con la hija de un reconocido empresario de la zona.
-                       De esta unión nacieron cinco hijos, quienes crecieron rodeados de la cultura del trabajo, el comercio y la pasión por la joyería. Los cinco se dedicaron al mundo de los negocios y a la actividad joyera, dando continuidad a una tradición familiar.</p>
+                       De esta unión nacieron cuatro hijos, quienes crecieron rodeados de la cultura del trabajo, el comercio y la pasión por la joyería. Los cuatros se dedicaron al mundo de los negocios y a la actividad joyera, dando continuidad a una tradición familiar.</p>
                     <p>Un legado que continúa: Lo que comenzó con el sueño de un joven campesino de Las Tapias se convirtió en una empresa familiar con una historia profundamente ligada a Tovar y a sus habitantes.
                        Joyería Senis representa mucho más que una actividad comercial: representa el esfuerzo de un padre, la unión de una familia y una tradición construida con dedicación, honestidad y perseverancia.
                        Una historia que comenzó con un sueño y que continúa generación tras generación.</p>

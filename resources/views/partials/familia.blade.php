@@ -24,7 +24,7 @@
         Nuestra Familia
       </h1>
       <p class="text-base sm:text-lg text-muted max-w-2xl mx-auto leading-relaxed">
-        El esfuerzo de un hombre visionario y la unión de cinco hijos que mantienen viva la tradición joyera y relojera en Tovar.
+        El esfuerzo de un hombre visionario y la unión de cuatro hijos que mantienen viva la tradición joyera y relojera en Tovar.
       </p>
     </div>
   </section>
@@ -105,7 +105,7 @@
     </div>
   </section>
 
-  <!-- SEGUNDA GENERACIÓN: LOS CINCO HIJOS -->
+  <!-- SEGUNDA GENERACIÓN: LOS CUATRO HIJOS -->
   <section class="py-16 sm:py-24 border-t border-neutral-100 bg-neutral-50/50">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       
@@ -114,10 +114,10 @@
           Segunda Generación
         </p>
         <h2 class="font-serif text-3xl font-semibold text-charcoal mb-4">
-          Cinco Hijos, Una Misma Tradición
+          Cuatro Hijos, Una Misma Tradición
         </h2>
         <p class="text-sm sm:text-base text-muted leading-relaxed">
-          De la unión matrimonial de Don Senis Oscar nacieron cinco hijos que crecieron rodeados de la cultura del trabajo, el comercio y el respeto por el oficio joyero, asegurando la continuidad del legado familiar.
+          De la unión matrimonial de Don Senis Oscar nacieron cuatro hijos que crecieron rodeados de la cultura del trabajo, el comercio y el respeto por el oficio joyero, asegurando la continuidad del legado familiar.
         </p>
       </div>
 
